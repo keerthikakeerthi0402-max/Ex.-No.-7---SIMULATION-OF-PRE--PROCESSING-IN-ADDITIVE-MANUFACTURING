@@ -44,9 +44,15 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1051" height="527" alt="Screenshot 2026-12-23 125648" src="https://github.com/user-attachments/assets/a2d2f0ac-380f-433a-8a35-8a6c9dbfe05e" />
+<img width="1046" height="520" alt="Screenshot 2026-12-23 125658" src="https://github.com/user-attachments/assets/dafa96eb-341c-47d5-ad71-43c75c78718e" />
+<img width="1042" height="542" alt="Screenshot 2026-12-23 125706" src="https://github.com/user-attachments/assets/238045ec-eb1a-4cd0-9a03-590033487086" />
+<img width="1036" height="516" alt="Screenshot 2026-12-23 125715" src="https://github.com/user-attachments/assets/6ea9bc37-deae-46c3-bf1f-5381e6b5b8ed" />
+<img width="1045" height="520" alt="Screenshot 2026-12-23 125723" src="https://github.com/user-attachments/assets/f7e835d4-6436-496c-a968-7384f287e0f7" />
 
-### Name:
-### Register Number:
+
+### Name:R.keerthika
+### Register Number:26011835
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
